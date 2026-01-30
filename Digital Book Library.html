@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Book Library</title>
+    <link rel="stylesheet" href="Informative & Creative Types.html">
+    <link rel="stylesheet" href="Non-Fiction Book Types.html">
+    <link rel="stylesheet" href="Fiction Book Types.html">
+    <link rel="stylesheet" href="Special_ Modern Book Types.html">
+
+
+    <style>
+         @import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        header , #nav_box{
+            background-color: rgb(72, 148, 161);
+            height: 130px;
+            display: flex;
+            align-items: center;
+            /* padding: 10px 30px; */
+            color: white;
+            font-size: 19px;
+            padding-left: 60px;
+             a{
+                 text-decoration: none;
+                /*color:black; */
+                color: white;
+                padding: 10px 120px;
+            }  
+        }
+        #nav_box a:hover{
+                text-decoration: none;
+                color:black;
+                /* padding: 10px 120px; */
+            } 
+        body{
+            background-color: white;
+        }
+    
+
+        #section1 {
+    display: flex;
+    gap: 20px;
+    padding: 15px 25px;
+    background: rgb(72, 148, 161);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+#section1 a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+#section1 a:hover {
+    background: white;
+    color: rgb(72, 148, 161);
+}
+
+/* active category */
+#section1 a.active {
+    background: white;
+    color: rgb(72, 148, 161);
+    font-weight: bold;
+}
+
+        article{
+              
+                font-family:"Cedarville Cursive", cursive;
+                font-weight: 300;
+                font-size: 25px;
+        }
+
+     #books {
+    padding: 40px;
+}
+
+#books table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#books th {
+    background: rgb(72, 148, 161);
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+}
+
+#books tr {
+    border-bottom: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+#books tr:hover {
+    background: #f2f8f9;
+}
+
+#books td {
+    padding: 25px;
+    text-align: center;
+    font-size: 18px;
+    vertical-align: middle;
+}
+
+
+#books img {
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#books img:hover {
+    transform: scale(1.05);
+}
+
+#books a.btn {
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+#books img:hover {
+    transform: scale(1.05);
+}
+
+#books a {
+    background: rgb(72, 148, 161);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+#books a:hover {
+    background: #333;
+}
+ 
+footer{
+     background-color: rgb(72, 148, 161);
+     width: 98%;
+    padding: 15px;
+    
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav id="nav_box" class="navbar" style="background-color:  rgb(72, 148, 161)" data-bs-theme="light">
+            <!-- <a href="#">Top collections</a> -->
+            <a href="task1.html">Home</a>
+            <a href="#">About Us</a>
+            <a href="Profile.html">Profile</a>
+            <a href="#">Login/Signup</a>
+
+        </nav>
+    </header>
+
+    <article id="article">
+        <h2>Overview of Book Types</h2>
+       <p> Books are an essential source of knowledge and creativity, available in many types. 
+    Fiction books focus on imaginative storytelling, while non-fiction books present real facts and experiences. 
+    Informative books such as guides, journals, and cookbooks share practical knowledge, and modern book types like poetry, comics, and interactive books offer creative and engaging ways to read.
+    </p>
+    </article>
+
+     
+    <div id="books">
+        <table border=" ">
+            <section id="section1">
+            <a href="Fiction Book Types.html"><h3>Fiction Book Types</h3></a>
+            <a href="Non-Fiction Book Types.html"><h3>Non-Fiction Book Types</h3></a>
+            <a href="Informative & Creative Types.html"><h3>Informative & Creative Types</h3></a>
+            <a href="Informative & Creative Types.html"><h3>Special / Modern Book Types</h3></a>
+    </section><br>
+        <tr>
+            <th>Book name</th>
+            <th>Book Image</th>
+            <th>Author</th>
+            <th>Link</th>
+        </tr>
+            <tr>
+                <td><center>The great GatsBy</center></td>
+                <td> <img src="https://i.etsystatic.com/20545894/r/il/7d8e6d/1977091569/il_570xN.1977091569_fv4f.jpg" alt="The great GatsBy" width="250px" height="350px"></td>
+                <td>F. Scott Fitzgerald</td>
+                <td><a href="https://www.planetebook.com/free-ebooks/the-great-gatsby.pdf">click here</a></td>
+            </tr>
+            <tr>
+                <td><center>The Time Machine</center></td>
+                <td><img src="https://5.imimg.com/data5/SELLER/Default/2022/12/EG/ID/HZ/119096088/the-time-machine-by-h-g-wells.jpg" alt="The Time Machine" width="250" height="300"></td>
+                <td>H.G.Wells</td>
+                <td><a href="https://www.fourmilab.ch/etexts/www/wells/timemach/timemach.pdf"  >click here</a></td>
+            </tr>
+            <tr>
+                <td><center>Treasure Island </center></td>
+                <td><img src="https://www.gutenberg.org/cache/epub/120/pg120.cover.medium.jpg" alt="The Treasure Island" width="250" height="300"></td>
+                <td>Robert Louis Stevenson</td>
+                <td><a href="https://www1.udel.edu/LLL/language/deutsch/handouts/summer_2015/Schatzinsel_E.pdf" >click here</a></td>
+            </tr>
+            <tr>
+                <td><center>the story of my life </center></td>
+                <td><img src="https://d-pdf.com/images/covers/2021/May/60984e640780c/9780553213874.jpg" alt="The story of my life" width="250" height="300"></td>
+                <td>Helen Keller</td>
+                <td><a href="https://cbseacademic.nic.in/web_material/doc/The%20Story%20of%20My%20Life,%20by%20Helen%20Keller.pdf">click here</a></td>
+            </tr>
+            <tr>
+                <td><center>The 7 Habits of Highly Effective People </center></td>
+                <td><img src="https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781471195709/the-7-habits-of-highly-effective-people-revised-and-updated-9781471195709_hr.jpg" alt="" width="250" height="300"></td>
+                <td> Stephen R. Covey</td>
+                <td><a href="https://icrrd.com/public/media/01-11-2020-212827The%207%20Habits%20of%20Highly%20Effective%20People.pdf ">click here</a></td>
+            </tr>
+            <tr>
+                <td><center>Maus</center></td>
+                <td> <img src="https://m.media-amazon.com/images/I/71nXxfnNEcL._AC_UF1000,1000_QL80_.jpg" alt="" width="250" height="300"></td>
+                <td>Art Spiegelman</td>
+                <td><a href="https://theteacherscrate.wordpress.com/wp-content/uploads/2014/09/maus-1-art-spiegelman1.pdf">click here</a></td>
+            </tr>
+            <tr>
+                <td><center>Bhagavad Gita </center></td>
+                <td><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1629896880i/58853848.jpg" alt="" width="250" height="300"></td>
+                <td> Vyasa</td>
+                <td><a href="https://ignca.gov.in/Asi_data/279.pdf">click here</a></td>
+            </tr>
+        </table>
+        <a href="#">more..</a>
+    </div>
+</body>
+
+<footer>
+    <center><p>&copy; 2025 ABC. All Rights are reserved.</p></center>
+</footer>
+</html>

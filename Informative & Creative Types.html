@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informative & Creative Types</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(72, 148, 161);
+    height: 130px;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 19px;
+    padding-left: 60px;
+}
+
+#nav_box {
+    display: flex;
+}
+
+#nav_box a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 120px;
+}
+
+#nav_box a:hover {
+    color: black;
+}
+
+body {
+    background-color: white;
+}
+
+/* Layout */
+#main_section {
+    display: flex;
+}
+
+/* Left sidebar */
+#types {
+    background-color: rgb(72, 148, 161);
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    min-height: 80vh;
+}
+
+#types a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 17px;
+}
+
+#types a:hover {
+    background: white;
+    color: rgb(72, 148, 161);
+    transform: translateX(8px);
+}
+
+#types a.active {
+    background: white;
+    color: rgb(72, 148, 161);
+    font-weight: bold;
+}
+
+/* Table */
+#book_table {
+    flex: 1;
+    padding: 30px;
+}
+
+#book_table table {
+    width: 1290px;
+    border-collapse: collapse;
+}
+
+#book_table th {
+    background: rgb(72, 148, 161);
+    color: white;
+    padding: 20px;
+    font-size: 18px;
+}
+
+#book_table tr {
+    border-bottom: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+#book_table tr:hover {
+    background: #f2f8f9;
+}
+
+#book_table td {
+    padding: 25px;
+    text-align: center;
+    font-size: 17px;
+    vertical-align: middle;
+}
+
+#book_table img {
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+#book_table img:hover {
+    transform: scale(1.05);
+}
+
+#book_table a {
+    background: rgb(72, 148, 161);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+#book_table a:hover {
+    background: black;
+}
+
+/* Footer */
+footer {
+    background-color: rgb(72, 148, 161);
+    height: 40px;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+    </style>
+</head>
+<body>
+        <header>
+              <nav id="nav_box">
+                <a href="Digital Book Library.html">Home</a>
+                <a href="#">Top Collections</a>
+                <a href="#">Kids fav</a>
+                <a href="Profile.html">Profile</a>
+              </nav>
+        </header><br><br>
+        
+    <section id="main_section">
+        <section id="types">
+            <a href="#">Handbook</a>
+            <a href="#">Case Study Book</a>
+            <a href="#">Research Book</a>
+            <a href="#">Essay Collection</a>
+            <a href="#">Travelogue</a>
+            <a href="#">Art Book</a>
+        </section>
+
+        <main>
+            <div id="book_table">
+                <table border=" ">
+                <tbody>
+                    <tr>
+                        <th>Book name</th>
+                        <th>Book Image</th>
+                        <th>Author</th>
+                        <th>Link</th>
+                    </tr>
+                    <tr>
+                       <td><center>The C Programming Language </center></td>
+                       <td> <img src="image copy.png" alt="The C Programming Language " width="250px" height="350px"></td>
+                       <td> Dennis Ritchie & Brian Kernighan</td>
+                       <td><a href="https://www.cimat.mx/ciencia_para_jovenes/bachillerato/libros/%5BKernighan-Ritchie%5DThe_C_Programming_Language.pdf">click here</a></td>
+                    </tr>
+
+                    <tr>
+                       <td><center>the structure of scientific revolutions</center></td>
+                       <td> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkqff7SsPDMf_eLFtnJNaUV2jqzTszPDaa9Q&s" alt="the structure of scientific revolutions" width="250px" height="350px"></td>
+                       <td>Thomas s. kuhn</td>
+                       <td><a href="https://www.lri.fr/~mbl/Stanford/CS477/papers/Kuhn-SSR-2ndEd.pdf">click here</a></td>
+                    </tr>
+
+                      <tr>
+                       <td><center>In Patagonia  </center></td>
+                       <td> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFJI8rad092tsaSSTlA50-hZJ1ec-bkziJAA&s" alt=" In Patagonia" width="250px" height="350px"></td>
+                       <td>Bruce Chatwin</td>
+                       <td><a href="https://www.scribd.com/document/844546261/in-patagonia ">click here</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+            
+        </main>
+        </section>
+      
+</body>
+<br><br>
+<footer>
+    <p>&copy; 2025 ABC. All Rights are reserved.</p>
+</footer>
+</html>

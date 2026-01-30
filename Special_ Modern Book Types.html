@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Fiction Book Types</title>
+    <style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(72, 148, 161);
+    height: 130px;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 19px;
+    padding-left: 60px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+#nav_box {
+    display: flex;
+}
+
+#nav_box a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 120px;
+}
+
+#nav_box a:hover {
+    color: black;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: white;
+}
+
+/* Scroll area */
+#main_section {
+    margin-top: 130px;
+    height: calc(100vh - 130px);
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    padding: 20px;
+}
+#main_section::-webkit-scrollbar {
+    width: 8px;
+}
+
+#main_section::-webkit-scrollbar-thumb {
+    background: rgb(72, 148, 161);
+    border-radius: 10px;
+}
+
+#types {
+    display: flex;
+    gap: 25px;
+    padding: 15px 30px;
+    background: #f2f6f7;
+    position: sticky;
+    top: 0; /* sticks inside main scroll */
+    z-index: 5;
+    border-bottom: 1px solid #ccc;
+}
+
+#types a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+#types a:hover {
+    background: rgb(72, 148, 161);
+    color: white;
+}
+
+#book_table table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+#book_table td {
+    padding: 20px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid #ddd;
+}
+
+#book_table tr {
+    transition: 0.3s;
+}
+
+#book_table tr:hover {
+    background: #f5f9fa;
+}
+
+#book_table img {
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#book_table img:hover {
+    transform: scale(1.05);
+}
+
+#book_table a {
+    background: rgb(72, 148, 161);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+#book_table a:hover {
+    background: #333;
+}
+    </style>
+</head>
+<body>
+    
+       <header>
+            <nav id="nav_box">
+            <a href="Digital Book Library.html">Home</a>
+            <a href="#">Top Collections</a>
+            <a href="#">Kids fav</a>
+            <a href="Profile.html">Profile</a>
+        </nav>
+
+        </header><br><br>
+        
+    <section id="main_section">
+        <section id="types">
+            <a href="#">Handbook</a>
+            <a href="#">Case Study Book</a>
+            <a href="#">Research Book</a>
+            <a href="#">Essay Collection</a>
+            <a href="#">Travelogue</a>
+            <a href="#">Art Book</a>
+        </section>
+
+        <main>
+            <div id="book_table">
+                <table border=" ">
+                <tbody>
+                    <tr>
+                       <td><center>The Story of My Experiments with Truth</center></td>
+                       <td> <img src="https://www.jaicobooks.com/wp-content/uploads/2022/12/j-1755-my-experiments-with-truth-an-autobiography-m-k-gandhi.jpg" alt="The Story of My Experiments with Truth" width="250px" height="350px"></td>
+                       <td>Mahatma Gandhi</td>
+                       <td><a href="https://angelofshiva1.s3.ap-south-1.amazonaws.com/resources/assets/readMaterial/71/My%20Experiments%20with%20Truth-165%20Pages%20(MK%20Gandhi)%20(E).pdf">click here</a></td>
+                    </tr>
+                      <tr>
+                       <td><center>Malgudi Days </center></td>
+                       <td> <img src="https://image.ebooks.com/cover/409444.jpg?width=210&height=315&quality=85" alt="Malgudi Days" width="250px" height="350px"></td>
+                       <td> R. K. Narayan</td>
+                       <td><a href="https://eruditesdps.wordpress.com/wp-content/uploads/2017/01/malgudi-days-narayan_-r-k_.pdf">click here</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+            
+        </main>
+        </section>
+
+</body>
+</html>
